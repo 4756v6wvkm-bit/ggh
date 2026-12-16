@@ -1,0 +1,32 @@
+{
+ "name": "鲜香米饭鸡蛋",
+ "method": "stir",
+ "items": [
+  {
+   "id": "rice",
+   "qty": 1
+  },
+  {
+   "id": "oil",
+   "qty": 15
+  },
+  {
+   "id": "soy",
+   "qty": 10
+  },
+  {
+   "id": "egg",
+   "qty": 2
+  }
+ ],
+ "steps": [],
+ "tags": [
+  "家常"
+ ],
+ "score": 89,
+ "taste": 5,
+ "note": "",
+ "author": "我的厨房",
+ "ts": 1797431108442,
+ "app": "cook-sim 1.0.003"
+}
