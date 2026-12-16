@@ -1,0 +1,79 @@
+{
+ "updated": 1765800010000,
+ "recipes": [
+  {
+   "name": "番茄炒蛋",
+   "author": "官方示例",
+   "file": "1765800000000-tomato-egg.json",
+   "method": "stir",
+   "tags": [
+    "家常",
+    "快手"
+   ],
+   "score": 96,
+   "ts": 1765800000000
+  },
+  {
+   "name": "青椒土豆丝",
+   "author": "官方示例",
+   "file": "1765800001000-qingjiao-tudousi.json",
+   "method": "stir",
+   "tags": [
+    "家常",
+    "快手",
+    "素食"
+   ],
+   "score": 93,
+   "ts": 1765800001000
+  },
+  {
+   "name": "清蒸鲈鱼",
+   "author": "官方示例",
+   "file": "1765800002000-qingzheng-luyu.json",
+   "method": "steam",
+   "tags": [
+    "低卡",
+    "家常"
+   ],
+   "score": 95,
+   "ts": 1765800002000
+  },
+  {
+   "name": "可乐鸡翅",
+   "author": "官方示例",
+   "file": "1765800003000-kele-jichi.json",
+   "method": "simmer",
+   "tags": [
+    "下饭",
+    "家常"
+   ],
+   "score": 92,
+   "ts": 1765800003000
+  },
+  {
+   "name": "蒜蓉西兰花",
+   "author": "官方示例",
+   "file": "1765800004000-suanrong-xilanhua.json",
+   "method": "stir",
+   "tags": [
+    "素食",
+    "低卡",
+    "快手"
+   ],
+   "score": 90,
+   "ts": 1765800004000
+  },
+  {
+   "name": "白萝卜炖排骨",
+   "author": "官方示例",
+   "file": "1765800005000-luobo-paigu.json",
+   "method": "stew",
+   "tags": [
+    "汤羹",
+    "家常"
+   ],
+   "score": 94,
+   "ts": 1765800005000
+  }
+ ]
+}
