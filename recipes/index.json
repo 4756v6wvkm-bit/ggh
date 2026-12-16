@@ -1,6 +1,45 @@
 {
- "updated": 1797431112508,
+ "updated": 1797431222437,
  "recipes": [
+  {
+   "name": "鲜香米饭鸡蛋",
+   "method": "stew",
+   "items": [
+    {
+     "id": "tomato",
+     "qty": 2
+    },
+    {
+     "id": "potato",
+     "qty": 1
+    },
+    {
+     "id": "brisket",
+     "qty": 300
+    },
+    {
+     "id": "salt",
+     "qty": 7
+    },
+    {
+     "id": "oil",
+     "qty": 15
+    }
+   ],
+   "steps": [],
+   "tags": [
+    "家常",
+    "下饭",
+    "汤羹"
+   ],
+   "score": 87,
+   "taste": 0,
+   "note": "",
+   "author": "我的厨房",
+   "ts": 1797431218794,
+   "app": "cook-sim 1.0.003",
+   "file": "1797431218795-鲜香米饭鸡蛋.json"
+  },
   {
    "name": "鲜香米饭鸡蛋",
    "method": "stir",
